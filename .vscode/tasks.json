@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup: Verify & Bootstrap",
+      "type": "shell",
+      "command": "scripts\\setup.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "Docker: Build sample",
+      "type": "shell",
+      "command": "scripts\\docker_build.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "K8s: Create kind cluster",
+      "type": "shell",
+      "command": "scripts\\kind_up.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "K8s: Deploy sample",
+      "type": "shell",
+      "command": "scripts\\k8s_deploy.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "K8s: Apply Ingress",
+      "type": "shell",
+      "command": "scripts\\k8s_ingress.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "Terraform: Init & Plan (local)",
+      "type": "shell",
+      "command": "scripts\\tf_plan.bat",
+      "problemMatcher": []
+    }
+  ]
+}

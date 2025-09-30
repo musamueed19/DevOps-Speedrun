@@ -1,0 +1,9 @@
+provider "random" {}
+
+resource "random_pet" "name" {
+  length = 2
+}
+
+output "pet" {
+  value = random_pet.name.id
+}

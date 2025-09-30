@@ -1,0 +1,13 @@
+{
+  "name": "devspeedrun-sample-app",
+  "version": "1.0.0",
+  "description": "Tiny Node web server for Docker & K8s labs",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "ms-azuretools.vscode-docker",
+    "hashicorp.terraform",
+    "AmazonWebServices.aws-toolkit-vscode",
+    "ms-kubernetes-tools.vscode-kubernetes-tools",
+    "redhat.vscode-yaml",
+    "eamodio.gitlens",
+    "github.vscode-github-actions"
+  ]
+}

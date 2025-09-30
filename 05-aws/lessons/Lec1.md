@@ -1,0 +1,1 @@
+- DevOps is a practice where we try to **deploy our code as quick as possible**

@@ -1,0 +1,19 @@
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+
+# Terraform
+**/.terraform/
+**/.terraform.lock.hcl
+**/tfplan
+**/*.tfstate
+**/*.tfstate.*
+
+# VS Code
+.vscode/*.log
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
