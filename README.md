@@ -25,16 +25,25 @@ Each module has:
 - Git: https://git-scm.com/download/win
 - Docker Desktop: https://www.docker.com/products/docker-desktop
 - kubectl: https://kubernetes.io/docs/tasks/tools/
-- kind: https://kind.sigs.k8s.io/
-- Terraform: https://developer.hashicorp.com/terraform/downloads
+- kind: https://kind.sigs.k8s.io/ (or use VS Code task "Install: kind (Windows)")
+- Terraform: https://developer.hashicorp.com/terraform/downloads (or use VS Code task "Install: Terraform (Windows)")
 - AWS CLI v2: https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html
 - Node.js LTS (for some demos): https://nodejs.org/
 
-2. Open this folder in VS Code. Recommended extensions will prompt to install.
+2. Start Docker Desktop and wait until it shows "Running".
 
-3. Run the setup task to verify tools and bootstrap a local cluster:
+3. Open this folder in VS Code. Recommended extensions will prompt to install.
+
+4. Run the setup task to verify tools and bootstrap a local cluster:
 
 - Terminal → Run Task → Setup: Verify & Bootstrap
+
+5. Build and deploy the local sample app:
+
+- Terminal → Run Task → Docker: Build sample
+- Terminal → Run Task → K8s: Create kind cluster (if not already)
+- Terminal → Run Task → K8s: Deploy sample
+- Optional: Terminal → Run Task → K8s: Apply Ingress, then open http://localhost:8080
 
 ## Learning flow
 
