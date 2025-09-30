@@ -36,6 +36,18 @@
       "type": "shell",
       "command": "scripts\\tf_plan.bat",
       "problemMatcher": []
+    },
+    {
+      "label": "Install: kind (Windows)",
+      "type": "shell",
+      "command": "scripts\\install_kind.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "Install: Terraform (Windows)",
+      "type": "shell",
+      "command": "scripts\\install_terraform.bat",
+      "problemMatcher": []
     }
   ]
 }

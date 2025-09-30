@@ -11,7 +11,15 @@ for %%T in (%TOOLS%) do (
     set MISSING=1
   ) else (
     echo [FOUND] %%T
-    %%T --version 2>&1
+    if /I "%%T"=="kubectl" (
+      kubectl version --client 2>&1
+    ) else if /I "%%T"=="kind" (
+      kind version 2>&1
+    ) else if /I "%%T"=="node" (
+      node -v 2>&1
+    ) else (
+      %%T --version 2>&1
+    )
   )
 )
 if defined MISSING (
@@ -30,12 +38,12 @@ if errorlevel 1 (
 )
 
 rem Optionally create a local kind cluster if not exists
-for /f "tokens=*" %%i in ('kind get clusters 2^>nul') do set HAS_KIND=1
-if not defined HAS_KIND (
+kind get clusters | findstr /I "^dev$" >nul
+if errorlevel 1 (
   echo Creating kind cluster 'dev'
   kind create cluster --name dev --wait 60s
 ) else (
-  echo kind cluster already present. Skipping create.
+  echo kind cluster 'dev' already present. Skipping create.
 )
 
 kubectl cluster-info

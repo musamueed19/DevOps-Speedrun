@@ -2,9 +2,9 @@ name: Repo CI
 
 on:
   push:
-    branches: [ main, proj-setup ]
+    branches: [main, proj-setup]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 jobs:
   sample-app:
